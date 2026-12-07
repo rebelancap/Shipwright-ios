@@ -22,7 +22,7 @@ C driver flags.
 @@ -7,6 +7,17 @@
  set(CMAKE_OSX_DEPLOYMENT_TARGET "10.15" CACHE STRING "Minimum OS X deployment version")
  
- project(Ship VERSION 9.3.0 LANGUAGES C CXX)
+ project(Ship VERSION 9.3.2 LANGUAGES C CXX)
 +
 +# SOH_IOS (overlay 0022): visionOS builds (PLATFORM=SIMULATOR_VISIONOS /
 +# VISIONOS) dispatch as iOS throughout the tree. Compilers and SDK are

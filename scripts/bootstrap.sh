@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-PIN="ecd889c2019b87e78b0a3d942a6a3fe98b7efaed" # tag 9.3.0 "Dewey Alpha", 2026-10-06
+PIN="682e2695c1e6d52cec35a6ff558f5361957fdaec" # tag 9.3.2 "Dewey Charlie"
 REPO="https://github.com/HarbourMasters/Shipwright.git"
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

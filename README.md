@@ -20,7 +20,7 @@ Tap **3D** or **VR** to enter, **Exit** to come back to the window; the game kee
 running across the switch. The gear button beside them opens the live settings for
 whichever mode you are in.
 
-Built on [Ship of Harkinian](https://github.com/HarbourMasters/Shipwright) **9.3.0** (Harbour
+Built on [Ship of Harkinian](https://github.com/HarbourMasters/Shipwright) **9.3.2** (Harbour
 Masters' native Ocarina of Time port) and
 [libultraship](https://github.com/HarbourMasters/libultraship), rendering natively on
 **Metal** — no translation layer. 100% vibe coded with lots of passion and attention
@@ -99,7 +99,7 @@ vanilla textures, that's the switch. Turn it off to compare against vanilla.
 - The **Ship of Harkinian enhancements menu** — the reason these ports exist: higher
   frame rates, widescreen, and the whole quality-of-life catalogue
 - **In-app ROM extraction** — no PC tools, no companion app
-- Everything new in Ship of Harkinian 9.3.0: **speedrun mode** (Speedrun and Speedrun MQ
+- Everything new in Ship of Harkinian 9.3 (through 9.3.2): **speedrun mode** (Speedrun and Speedrun MQ
   presets, with a quest select screen when you start a file), **new randomizer shuffles**
   (signs, butterflies, rocks, silver rupees, masks and more) and redesigned win conditions,
   **boss death skips** for every boss, expanded cutscene skips, and **instant text**
